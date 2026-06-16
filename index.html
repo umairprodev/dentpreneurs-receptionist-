@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI Receptionist Demo for Dentpreneurs — Built for Dr. Adam Persky and Dr. Silva Battaglin. Cosmetic and sleep dentistry patient intake, 24/7." />
+  <title>Dentpreneurs AI Receptionist Demo</title>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#">
+        <div class="nav-logo" aria-hidden="true">🦷</div>
+        <span class="nav-name">Dent<span>preneurs</span></span>
+      </a>
+
+      <ul class="nav-pills" role="list">
+        <li><a href="#problem">The Problem</a></li>
+        <li><a href="#solution">The Solution</a></li>
+        <li><a href="#demo">Live Demo</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#cta" class="nav-cta">Schedule Walkthrough</a></li>
+      </ul>
+
+      <button class="nav-mobile-btn" aria-label="Toggle menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-rings" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        <span>Live Demo — AI Patient Intake</span>
+      </div>
+
+      <h1 id="heroTitle" class="hero-title display-headline">
+        AI Receptionist Demo<br>for <em>Dentpreneurs</em>
+      </h1>
+
+      <p class="hero-subtitle">
+        Built for cosmetic and sleep dentistry teams that want every new patient enquiry answered instantly — 24 hours a day, 7 days a week.
+      </p>
+
+      <div class="hero-badges" role="list" aria-label="Practice specialties">
+        <span class="badge" role="listitem"><i class="bi bi-stars"></i> Cosmetic Dentistry</span>
+        <span class="badge" role="listitem"><i class="bi bi-moon-stars"></i> Sleep Dentistry</span>
+        <span class="badge" role="listitem"><i class="bi bi-robot"></i> AI-Powered Patient Intake</span>
+        <span class="badge" role="listitem"><i class="bi bi-clock-history"></i> 24/7 Lead Response</span>
+      </div>
+
+      <div class="hero-actions">
+        <a id="tryDemoBtn" href="#demo" class="btn btn-gold">
+          <i class="bi bi-play-circle-fill"></i> Try the Live Demo
+        </a>
+        <a href="#solution" class="btn btn-ghost">
+          <i class="bi bi-arrow-down"></i> See How It Works
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       PROBLEM SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="section problem-section" id="problem" aria-labelledby="problemTitle">
+    <div class="section-inner">
+      <div class="fade-up">
+        <div class="section-label">The Challenge</div>
+        <h2 class="section-title" id="problemTitle">
+          High-value patients shouldn't fall through the cracks
+        </h2>
+        <p class="section-subtitle">
+          Cosmetic and sleep dentistry enquiries require fast, personalised responses. Most practices aren't equipped to deliver them around the clock.
+        </p>
+      </div>
+
+      <div class="problem-grid">
+        <div class="problem-card fade-up stagger-1">
+          <div class="problem-icon" aria-hidden="true">💸</div>
+          <h3>High-value cosmetic enquiries go cold — fast</h3>
+          <p>A prospective smile makeover patient who doesn't hear back within an hour will move on. At $8k–$30k per case, every missed lead is a significant loss for SmileSketchVegas.</p>
+        </div>
+
+        <div class="problem-card fade-up stagger-2">
+          <div class="problem-icon" aria-hidden="true">😴</div>
+          <h3>Sleep dentistry patients need guided intake</h3>
+          <p>Sleep apnea and snoring patients often don't know where to start. They need education, empathy, and a clear next step — before they'll commit to an appointment.</p>
+        </div>
+
+        <div class="problem-card fade-up stagger-3">
+          <div class="problem-icon" aria-hidden="true">🌙</div>
+          <h3>Busy teams miss after-hours opportunities</h3>
+          <p>Most dental enquiries happen outside business hours. Without an automated intake system, Diamond Dentistry and Dentpreneurs are invisible when patients are ready to act.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       SOLUTION SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="section solution-section" id="solution" aria-labelledby="solutionTitle">
+    <div class="section-inner">
+      <div class="fade-up">
+        <div class="section-label" style="color: var(--gold);">The Solution</div>
+        <h2 class="section-title" id="solutionTitle">
+          An AI receptionist that never sleeps
+        </h2>
+        <p class="section-subtitle">
+          Deploy across your website, SMS, WhatsApp, and email. Every new patient gets an instant, intelligent, branded response — day or night.
+        </p>
+      </div>
+
+      <div class="solution-grid">
+        <div class="sol-card fade-up stagger-1">
+          <div class="sol-icon" aria-hidden="true">⚡</div>
+          <div>
+            <h4>Instant 24/7 reply across all channels</h4>
+            <p>Responds the moment a patient reaches out — via website chat, SMS, WhatsApp, or email. No delay, no voicemail.</p>
+          </div>
+        </div>
+
+        <div class="sol-card fade-up stagger-2">
+          <div class="sol-icon" aria-hidden="true">🦷</div>
+          <div>
+            <h4>Cosmetic & sleep dentistry FAQs answered</h4>
+            <p>Trained on your procedures — veneers, bonding, whitening, SmileSketch, oral appliances, CPAP alternatives, and more.</p>
+          </div>
+        </div>
+
+        <div class="sol-card fade-up stagger-3">
+          <div class="sol-icon" aria-hidden="true">📋</div>
+          <div>
+            <h4>Full patient contact collection</h4>
+            <p>Captures name, phone, email, concern, and preferred appointment time before the team even wakes up.</p>
+          </div>
+        </div>
+
+        <div class="sol-card fade-up stagger-4">
+          <div class="sol-icon" aria-hidden="true">✨</div>
+          <div>
+            <h4>Cosmetic smile makeover qualification</h4>
+            <p>Identifies high-intent cosmetic patients, captures their concerns, and flags them as priority leads for Dr. Persky and Dr. Battaglin.</p>
+          </div>
+        </div>
+
+        <div class="sol-card fade-up stagger-5">
+          <div class="sol-icon" aria-hidden="true">😴</div>
+          <div>
+            <h4>Sleep apnea / snoring enquiry qualification</h4>
+            <p>Guides sleep patients through a tailored intake — including sleep study status — before routing to the right clinician.</p>
+          </div>
+        </div>
+
+        <div class="sol-card fade-up stagger-6">
+          <div class="sol-icon" aria-hidden="true">🔔</div>
+          <div>
+            <h4>Clean lead summary delivered to the team</h4>
+            <p>Every captured lead is formatted and sent to the clinic instantly — ready for follow-up with zero manual data entry.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       LIVE DEMO SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="section demo-section" id="demo" aria-labelledby="demoTitle">
+    <div class="section-inner">
+      <div class="fade-up">
+        <div class="section-label">Interactive Demo</div>
+        <h2 class="section-title" id="demoTitle">See the AI receptionist in action</h2>
+        <p class="section-subtitle">
+          This is a live, interactive preview of how Dentpreneurs AI responds to new patient enquiries. Select an option below and experience the full intake flow.
+        </p>
+      </div>
+
+      <div class="demo-layout">
+
+        <!-- Chat Widget -->
+        <div class="chat-widget fade-up stagger-1" role="region" aria-label="AI Receptionist Chat Demo">
+          <div class="chat-header">
+            <div class="chat-avatar" aria-hidden="true">🦷</div>
+            <div class="chat-header-text">
+              <h3>Dentpreneurs AI Receptionist</h3>
+              <p>SmileSketchVegas · Diamond Dentistry · Dentpreneurs</p>
+            </div>
+            <div class="chat-status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              Online now
+            </div>
+          </div>
+
+          <!-- Messages -->
+          <div class="chat-messages" id="chatMessages" aria-live="polite" aria-label="Chat messages" role="log"></div>
+
+          <!-- Quick options -->
+          <div class="quick-options" id="chatOptions" role="list" aria-label="Quick reply options"></div>
+
+          <!-- Text input -->
+          <div class="chat-input-area">
+            <label for="chatInput" class="sr-only">Type your message</label>
+            <input
+              type="text"
+              class="chat-input"
+              id="chatInput"
+              placeholder="Select an option below…"
+              disabled
+              aria-label="Chat message input"
+            />
+            <button class="chat-send" id="chatSend" aria-label="Send message">
+              <i class="bi bi-send-fill"></i>
+            </button>
+          </div>
+
+          <button class="chat-reset" id="chatReset" aria-label="Restart demo conversation">
+            ↺ Restart demo
+          </button>
+        </div>
+
+
+        <!-- Lead Summary Panel -->
+        <div class="lead-panel fade-up stagger-2">
+
+          <!-- Clinic Notification Preview -->
+          <div class="lead-card" role="region" aria-label="Clinic lead summary">
+            <div class="lead-card-header">
+              <h4><i class="bi bi-person-badge"></i> &nbsp;Clinic Notification Preview</h4>
+              <span class="lead-badge" id="leadBadge">Awaiting</span>
+            </div>
+
+            <div class="lead-fields">
+              <div class="lead-field">
+                <span class="lead-field-label">Name</span>
+                <span class="lead-field-val empty" id="fName">–</span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Phone</span>
+                <span class="lead-field-val empty" id="fPhone">–</span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Email</span>
+                <span class="lead-field-val empty" id="fEmail">–</span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Interest</span>
+                <span class="lead-field-val empty" id="fInterest">–</span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Concern</span>
+                <span class="lead-field-val empty" id="fConcern">–</span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Timeline</span>
+                <span class="lead-field-val empty" id="fTimeline">–</span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Pref. Time</span>
+                <span class="lead-field-val empty" id="fPrefTime">–</span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Lead Type</span>
+                <span id="fType"><span class="lead-field-val empty">–</span></span>
+              </div>
+              <div class="lead-field">
+                <span class="lead-field-label">Status</span>
+                <span class="lead-field-val empty" id="fStatus">–</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Alert Preview -->
+          <div class="alert-box" id="alertBox" role="alert" aria-live="assertive">
+            <div class="alert-icon" aria-hidden="true">✅</div>
+            <div>
+              <h5>Team Alert Preview</h5>
+              <p>New qualified patient enquiry captured and ready for follow-up by Dr. Persky or Dr. Battaglin.</p>
+            </div>
+          </div>
+
+          <!-- Powered-by note -->
+          <div style="
+            background: rgba(201,168,76,0.06);
+            border: 1px solid rgba(201,168,76,0.18);
+            border-radius: 12px;
+            padding: 18px;
+            text-align: center;
+          ">
+            <p style="font-size:0.8rem; color: var(--slate); line-height:1.6;">
+              In production, this lead summary is delivered instantly to your team via <strong>SMS, email, or CRM</strong> — with no manual work required.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       WORKFLOW SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="section workflow-section" id="workflow" aria-labelledby="workflowTitle">
+    <div class="section-inner">
+      <div class="fade-up" style="text-align: center; margin-bottom: 0;">
+        <div class="section-label" style="justify-content: center;">How It Works</div>
+        <h2 class="section-title" id="workflowTitle" style="text-align: center; max-width: 500px; margin: 0 auto 12px;">
+          From enquiry to booked appointment
+        </h2>
+        <p class="section-subtitle" style="text-align: center; margin: 0 auto;">
+          Five seamless steps — all automated, all branded, all working while your team sleeps.
+        </p>
+      </div>
+
+      <div class="workflow-track fade-up stagger-1" role="list" aria-label="Workflow steps">
+        <div class="wf-step" role="listitem">
+          <div class="wf-node" aria-hidden="true">📩</div>
+          <div>
+            <h4>New Enquiry</h4>
+            <p>Patient reaches out via web, SMS, WhatsApp, or email</p>
+          </div>
+        </div>
+
+        <div class="wf-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></div>
+
+        <div class="wf-step" role="listitem">
+          <div class="wf-node" aria-hidden="true">🤖</div>
+          <div>
+            <h4>AI Replies Instantly</h4>
+            <p>Branded response in under 5 seconds, any hour</p>
+          </div>
+        </div>
+
+        <div class="wf-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></div>
+
+        <div class="wf-step" role="listitem">
+          <div class="wf-node" aria-hidden="true">🧠</div>
+          <div>
+            <h4>Patient Qualified</h4>
+            <p>Cosmetic or sleep lead identified and contact details captured</p>
+          </div>
+        </div>
+
+        <div class="wf-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></div>
+
+        <div class="wf-step" role="listitem">
+          <div class="wf-node" aria-hidden="true">📅</div>
+          <div>
+            <h4>Consultation Requested</h4>
+            <p>Preferred time collected and appointment intent confirmed</p>
+          </div>
+        </div>
+
+        <div class="wf-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></div>
+
+        <div class="wf-step" role="listitem">
+          <div class="wf-node" aria-hidden="true">🔔</div>
+          <div>
+            <h4>Team Notified</h4>
+            <p>Clean lead summary delivered to Dr. Persky or Dr. Battaglin instantly</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       CTA SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="section cta-section" id="cta" aria-labelledby="ctaTitle">
+    <div class="section-inner">
+      <div class="cta-inner fade-up">
+        <div class="section-label" style="justify-content: center; color: var(--gold);">Ready to Deploy?</div>
+        <h2 class="section-title display-headline" id="ctaTitle" style="max-width: 640px; margin: 0 auto;">
+          Imagine this connected to your website, SMS, WhatsApp, and email
+        </h2>
+        <p class="section-subtitle">
+          Every new patient answered. Every cosmetic lead captured. Every sleep enquiry qualified. Around the clock, without adding to your team's workload.
+        </p>
+
+        <a href="mailto:hello@dentpreneurs.com?subject=AI%20Receptionist%20Walkthrough%20Request" class="btn btn-gold" style="font-size: 1rem; padding: 16px 36px;">
+          <i class="bi bi-calendar2-check"></i> Schedule 15-Minute Walkthrough
+        </a>
+
+        <p style="font-size: 0.8rem; color: rgba(255,255,255,0.35); margin-top: 14px;">
+          No commitment required. Free personalised demo for Dentpreneurs practices.
+        </p>
+
+        <div class="cta-doctors" role="list" aria-label="Practice doctors">
+          <div class="doctor-tag" role="listitem">
+            <div class="doctor-avatar ap" aria-hidden="true">AP</div>
+            <div class="doctor-info">
+              <strong>Dr. Adam Persky</strong>
+              <span>Cosmetic &amp; Sleep Dentistry · UNLV Clinical Faculty</span>
+            </div>
+          </div>
+
+          <div class="doctor-divider" aria-hidden="true"></div>
+
+          <div class="doctor-tag" role="listitem">
+            <div class="doctor-avatar sb" aria-hidden="true">SB</div>
+            <div class="doctor-info">
+              <strong>Dr. Silva Battaglin</strong>
+              <span>Cosmetic Dentistry · SmileSketchVegas · UNLV Clinical Faculty</span>
+            </div>
+          </div>
+
+          <div class="doctor-divider" aria-hidden="true"></div>
+
+          <div style="text-align: left;">
+            <p style="font-size:0.75rem; color:rgba(255,255,255,0.4); line-height:1.6;">
+              <i class="bi bi-geo-alt" style="color:var(--gold);"></i> Las Vegas, NV<br>
+              Dentpreneurs · SmileSketchVegas · Diamond Dentistry
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copy">
+        <strong style="color:rgba(255,255,255,0.6);">Dentpreneurs AI Receptionist Demo</strong><br>
+        Built for Dr. Adam Persky &amp; Dr. Silva Battaglin · Las Vegas, NV<br>
+        This is a demonstration prototype. All patient data entered is simulated and not stored.
+      </div>
+      <div class="footer-brands" role="list" aria-label="Practice brands">
+        <span class="footer-brand-tag" role="listitem">Dentpreneurs</span>
+        <span class="footer-brand-tag" role="listitem">SmileSketchVegas</span>
+        <span class="footer-brand-tag" role="listitem">Diamond Dentistry</span>
+        <span class="footer-brand-tag" role="listitem">UNLV SDM</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Screen reader only utility -->
+  <style>.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }</style>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
